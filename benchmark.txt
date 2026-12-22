@@ -1,0 +1,9 @@
+Overlap correct: 8/13
+  What is the WiFi password? expected None, got hardware
+  How much is the annual bonus? expected None, got hardware
+  Can I bring a dog to work? expected None, got rooms
+  Where can I leave my car? expected parking, got None
+  Does travel insurance cover illness? expected None, got travel
+TF-IDF correct: 11/13
+  Where can I leave my car? expected parking, got None
+  Does travel insurance cover illness? expected None, got travel
