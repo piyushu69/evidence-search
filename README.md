@@ -1,5 +1,11 @@
 # Evidence Search
 
+[Piyush Upadhyay](https://github.com/piyushu69) · Python 3.11
+
+I built this experiment around one awkward search result. Ask about travel insurance and the tool confidently finds a rule about travel receipts. A shared word is enough to retrieve a plausible but irrelevant source.
+
+Try `python search.py "Does travel insurance cover illness?"` after installing the dependencies below. Compare it with `python search.py "Where can I leave my car?"`, which misses a relevant parking rule.
+
 Search eight fictional handbook entries and return the matching source text with its ID. If no passage reaches a cosine similarity of 0.25, the tool abstains.
 
 ## Try it with Python 3.11
